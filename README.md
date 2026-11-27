@@ -1,5 +1,7 @@
 # Counting AI agent incidents with AIM: notes for people who read the numbers
 
+Result so far: events that mention AI agents (one OR query over "AI agent", "AI agents", "agentic") went from 0.6% to 4.6% of all AIM incidents and hazards, January to September 2025 vs. 2026; 3 of 4 figures from an OECD paper come out again from the public API.
+
 **Status: work in progress (started October 2026).**
 
 This project uses public data from the OECD AI Incidents and Hazards Monitor
@@ -116,7 +118,7 @@ the latest month should be read as not complete.
 - [x] `src/descriptives.py`: general numbers, in `results/descriptives.md`.
 - [ ] Charts for notes 1 and 3.
 - [ ] Extend the event-level pull to 2025.
-- [ ] Severity is a separate, later project: github.com/Balmisjutas/ai-incident-severity.
+- [ ] Severity is a separate, later project: https://github.com/Balmisjutas/ai-incident-severity.
 
 ## Reproduce
 
